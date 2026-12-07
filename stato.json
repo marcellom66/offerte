@@ -1,12 +1,11 @@
 {
   "esito": "success",
-  "generato_il": "2026-11-30",
-  "offerte": 1105,
+  "generato_il": "2026-12-07",
+  "offerte": 459,
   "catene": [
     "Conad",
     "Lidl",
-    "MD",
-    "PIM"
+    "MD"
   ],
   "volantini": [
     {
@@ -25,14 +24,14 @@
       "offerte": 288
     },
     {
-      "catena": "PIM",
-      "nome": "Pim-Agorà-Iperfamily",
-      "offerte": 683
+      "catena": "Lidl",
+      "nome": "Nuova apertura",
+      "offerte": 52
     },
     {
       "catena": "Lidl",
-      "nome": "La Black Week che vale davvero",
-      "offerte": 31
+      "nome": "Nuova apertura",
+      "offerte": 52
     }
   ],
   "avvisi": [
@@ -41,6 +40,7 @@
     "MD: 288 offerte dal volantino di ROMA (zona sud-macel-gastro, valido fino al 2026-12-13)",
     "Pam - Panorama (link del 22/10-4/11: da aggiornare ogni settimana): spento (attivo: false)",
     "Esselunga - Roma Lattanzio (spenta: nessun negozio vicino): spento (attivo: false)",
-    "Lidl: 31 offerte dai volantini con il testo dentro"
+    "PIM: non trovo il PDF nella pagina (nella pagina non c'e' nessun pdf)",
+    "Lidl: 104 offerte dai volantini con il testo dentro"
   ]
 }
