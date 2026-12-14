@@ -1,46 +1,36 @@
 {
   "esito": "success",
-  "generato_il": "2026-12-07",
-  "offerte": 459,
+  "generato_il": "2026-12-14",
+  "offerte": 1235,
   "catene": [
     "Conad",
-    "Lidl",
-    "MD"
+    "MD",
+    "PIM"
   ],
   "volantini": [
     {
       "catena": "Conad",
-      "nome": "Catalogo regali Natale",
-      "offerte": 82
-    },
-    {
-      "catena": "Conad",
       "nome": "Volantino con QR offerte",
-      "offerte": 25
+      "offerte": 21
     },
     {
       "catena": "MD",
       "nome": "Roma (Via di Vermicino)",
-      "offerte": 288
+      "offerte": 320
     },
     {
-      "catena": "Lidl",
-      "nome": "Nuova apertura",
-      "offerte": 52
-    },
-    {
-      "catena": "Lidl",
-      "nome": "Nuova apertura",
-      "offerte": 52
+      "catena": "PIM",
+      "nome": "Pim-Agorà-Iperfamily",
+      "offerte": 894
     }
   ],
   "avvisi": [
     "Conad: non trovo il PDF nella pagina (HTTP Error 404: Not Found)",
     "Conad: non trovo il PDF nella pagina (HTTP Error 404: Not Found)",
-    "MD: 288 offerte dal volantino di ROMA (zona sud-macel-gastro, valido fino al 2026-12-13)",
+    "Conad: non trovo il PDF nella pagina (HTTP Error 404: Not Found)",
+    "MD: 320 offerte dal volantino di ROMA (zona sud-macel-gastro, valido fino al 2026-12-31)",
     "Pam - Panorama (link del 22/10-4/11: da aggiornare ogni settimana): spento (attivo: false)",
     "Esselunga - Roma Lattanzio (spenta: nessun negozio vicino): spento (attivo: false)",
-    "PIM: non trovo il PDF nella pagina (nella pagina non c'e' nessun pdf)",
-    "Lidl: 104 offerte dai volantini con il testo dentro"
+    "Lidl: 0 offerte dai volantini con il testo dentro"
   ]
 }
